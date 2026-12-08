@@ -1,0 +1,33 @@
+[size=5][b]UnoCoop v2.0 — Native Online Co-op Mod (2–4 Players, All 10 DLCs)[/b][/size]
+
+Play [b]UNO (PC / Unity 2020.3.32f1 IL2CPP x64)[/b] online with [b]2 to 4 friends[/b] directly from UNO's [b]own native in-game menus[/b] ([i]Play -> Create Lobby[/i], [i]Join Online[/i], [i]Invite[/i], [i]2v2 Co-op[/i], all 10 DLCs, and all House Rules) without Ubisoft Connect / Uplay servers.
+
+[size=4][b]Features[/b][/size]
+[list]
+[*]100% Native in-game Lobby, Invite, Leave Lobby, and Rematch flow.
+[*]Supports all 10 DLCs: Classic, Winter, UNO Flip!, Just Dance, Rabbids, Rayman, 50th Anniversary, Far Cry 6, Valhalla, and Gods & Monsters.
+[*]Supports all House Rules (Stacking, 7-0, Jump-In, Force Play, Draw-to-Match, Free Wild +4, 2v2 Co-op, Score Limits 200/500).
+[*]Supports 2–4 human players (automatically fills remaining seats with AI for 2P/3P).
+[*]Works over [b]Steam Spacewar (AppID 480)[/b] with relay enabled for high-ping/CGNAT networks, plus [b]Direct Reliable UDP (Port 43876)[/b] for LAN / Radmin VPN (press [b]F8[/b]).
+[/list]
+
+[size=4][b]Requirements[/b][/size]
+[list]
+[*]UNO PC (Unity 2020.3.32f1 IL2CPP x64)
+[*]BepInEx 6 (Unity IL2CPP x64)
+[*]Steam running (for Steam lobbies) or LAN / Radmin VPN (for Direct UDP mode)
+[/list]
+
+[size=4][b]Installation[/b][/size]
+[list=1]
+[*]Install [b]BepInEx 6 (Unity IL2CPP x64)[/b] into your UNO game folder (next to [code]UNO.exe[/code]).
+[*]Extract [b]UnoCoop_Release.zip[/b] into your UNO game root folder so [code]steam_api64.dll[/code] and [code]steam_appid.txt[/code] are next to [code]UNO.exe[/code], and [code]UnoCoop.dll[/code] is inside [code]BepInEx/plugins/[/code].
+[*]Open Steam and launch [code]UNO.exe[/code].
+[/list]
+
+[size=4][b]How to Play[/b][/size]
+[list]
+[*][b]Host:[/b] Click [i]Play -> Create Lobby[/i] in-game, pick any DLC/House Rules/2v2, then click [b]Invite[/b] (or press [b]F8[/b] to copy your Lobby ID).
+[*][b]Friends:[/b] Accept the Steam invite, click [i]Join Online[/i] in-game, or press [b]F8[/b] and paste the Lobby ID.
+[*][b]LAN / Radmin VPN:[/b] Press [b]F8[/b], toggle [i]Use Direct UDP / LAN / Radmin instead of Steam[/i], enter Host IPv4, and click [i]Join UDP Now[/i].
+[/list]
